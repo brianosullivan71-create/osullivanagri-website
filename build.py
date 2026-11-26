@@ -645,4 +645,20 @@ for name, (title, body) in PAGES.items():
         (OUT / ".preview" / name).write_text(fragment(name, title, body), encoding="utf-8")
     else:
         (OUT / ".preview" / name).write_text(full_doc(name, title, body), encoding="utf-8")
+
+# Short address for the WhatsApp channel: osullivanagri.com/whatsapp
+WHATSAPP_CHANNEL = "https://whatsapp.com/channel/0029VbEIykQ5a246OrjqGG25"
+(OUT / "site" / "whatsapp").mkdir(parents=True, exist_ok=True)
+(OUT / "site" / "whatsapp" / "index.html").write_text(f"""<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O'Sullivan Agri on WhatsApp</title>
+<meta http-equiv="refresh" content="0; url={WHATSAPP_CHANNEL}">
+<link rel="canonical" href="{WHATSAPP_CHANNEL}">
+<script>location.replace("{WHATSAPP_CHANNEL}");</script>
+</head><body style="font-family:sans-serif;padding:2em">
+<p>Opening the O'Sullivan Agri WhatsApp channel&hellip;</p>
+<p><a href="{WHATSAPP_CHANNEL}">Tap here if it doesn't open</a></p>
+</body></html>
+""", encoding="utf-8")
 print("built", len(PAGES), "pages")
