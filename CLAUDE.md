@@ -69,3 +69,5 @@ Yellow `.todo` boxes mark facts not yet confirmed by Brian. Never invent busines
   Photos of pipes/covers/panels show other makers' labels: don't name brands for them. Meal bins photo added later (hardware.html, "Meal bins" section).
   Processed with tools/clean_photos.py (glare 0) plus crops; new photos live in src/assets/photos/.
 
+- WhatsApp channel (26 Nov 2026): "O'Sullivan Agri" channel, link https://whatsapp.com/channel/0029VbEIykQ5a246OrjqGG25.
+  Short address osullivanagri.com/whatsapp redirects to it (built in build.py as site/whatsapp/index.html). Used in the launch text, counter sign and Christmas cards.
