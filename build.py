@@ -98,7 +98,7 @@ def footer():
       </div>
       <div><h4>Visit</h4><p>Baylands, Camolin,<br>Enniscorthy, Co. Wexford<br><b style="color:var(--on-green)">Y21 T189</b></p><p style="margin-top:8px"><a href="{MAPS}" target="_blank" rel="noopener">Get directions</a></p></div>
       <div><h4>Opening hours</h4><div class="stack" style="gap:6px">{HOURS_ROWS}</div></div>
-      <div><h4>Contact</h4><ul><li><a href="{TEL}">{PHONE}</a></li><li><a href="mailto:{EMAIL}">{EMAIL}</a></li><li><a href="{FB}" target="_blank" rel="noopener">Facebook</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="{TEL}">{PHONE}</a></li><li><a href="mailto:{EMAIL}">{EMAIL}</a></li><li><a href="{FB}" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://whatsapp.com/channel/0029VbEIykQ5a246OrjqGG25" target="_blank" rel="noopener">WhatsApp channel</a></li></ul></div>
     </div>
     <p style="margin-top:28px">Also at our Kerry branch: {KERRY}, V31 Y472 · <a href="{KERRY_TEL}">{KERRY_PHONE}</a></p>
     <div class="foot-base"><span>© 2026 O'Sullivan Agricultural Services Ltd</span><span>DAFM-registered pesticide store · Licensed merchant for animal remedies</span></div>
@@ -183,6 +183,16 @@ PAGES["index.html"] = ("O'Sullivan Agri | Farm supplies & advice, Camolin", f'''
     {photo("shop-animal-health", "Shelves of animal health products", "Animal health", True)}
     {photo("footwear", "Boots and footwear on display", "Footwear", True)}
   </div>
+</div></section>
+
+<section class="band band-green" id="whatsapp"><div class="wrap split" style="align-items:center">
+  <div class="stack"><p class="eyebrow">Offers on WhatsApp</p><h2>Follow our WhatsApp channel</h2>
+  <p class="muted" style="font-size:1.14rem">Exclusive offers and new lines in stock, straight to your phone. Show the offer at the counter to claim it. Your phone number stays private.</p>
+  <div><a class="btn btn-straw" href="https://whatsapp.com/channel/0029VbEIykQ5a246OrjqGG25" target="_blank" rel="noopener">Follow on WhatsApp</a></div>
+  <p class="muted">Or type <b style="color:var(--on-green)">osullivanagri.com/whatsapp</b> into your phone.</p></div>
+  <div class="card stack wa-qr" style="background:var(--surface);color:var(--ink);text-align:center;justify-self:center;max-width:320px">
+  <img src="assets/whatsapp-qr.png" width="290" height="290" alt="QR code for the O'Sullivan Agri WhatsApp channel" style="width:100%;height:auto">
+  <p style="margin:0;font-weight:700">Scan with your phone camera</p></div>
 </div></section>
 
 <section class="band"><div class="wrap split" style="align-items:center">
