@@ -642,7 +642,7 @@ HEAD_TPL = '''<meta charset="utf-8">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=20261204">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <meta property="og:image" content="https://osullivanagri.com/assets/logo.png">
 <meta property="og:site_name" content="O'Sullivan Agri">'''
