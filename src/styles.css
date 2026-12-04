@@ -211,3 +211,11 @@ table.list td.num{text-align:right;white-space:nowrap}
 .photo-banner img{aspect-ratio:1600/792}
 .gallery.gallery-stores .photo img{aspect-ratio:3/2}
 @media (max-width:980px){.gallery-stores .photo:first-child{grid-column:1/-1}}
+
+/* Christmas hours notice (remove after 4 Jan 2027) */
+.xmas{background:var(--straw-soft);border-bottom:3px solid var(--straw);padding:18px 0}
+.xmas h2{font-size:1.5rem;margin:0 0 10px}
+.xmas ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:6px 22px}
+.xmas li{display:flex;flex-direction:column}
+.xmas li span{font-size:.95rem}
+.xmas p{margin:10px 0 0;font-size:.95rem}

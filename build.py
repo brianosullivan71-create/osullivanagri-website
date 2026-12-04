@@ -70,6 +70,21 @@ HOURS_ROWS = ('<div class="open-row"><span>Mon – Fri</span><b>9.00am – 6.00p
               '<div class="open-row"><span>Lunch, Mon – Fri</span><b>Closed 1.00 – 2.00pm</b></div>'
               '<div class="open-row"><span>Saturday</span><b>9.00am – 1.00pm</b></div>'
               '<div class="open-row"><span>Sun &amp; bank holidays</span><b>Closed</b></div>')
+
+# Christmas 2026 hours (Camolin). Hidden automatically from Mon 4 Jan 2027; remove after.
+XMAS_ROWS = [("Thu 24 – Mon 28 Dec", "Closed"),
+             ("Tue 29 &amp; Wed 30 Dec", "9.00am – 5.30pm (closed 1–2pm)"),
+             ("Thu 31 Dec &amp; Fri 1 Jan", "Closed"),
+             ("Sat 2 Jan", "9.00am – 1.00pm"),
+             ("Mon 4 Jan", "Back to normal hours")]
+def xmas_notice():
+    rows = "".join(f'<li><span>{d}</span><b>{t}</b></li>' for d, t in XMAS_ROWS)
+    return f'''<section class="xmas" id="xmasHours" aria-label="Christmas opening hours"><div class="wrap">
+  <h2>Christmas opening hours · Camolin</h2>
+  <ul>{rows}</ul>
+  <p>Wishing all our customers a happy Christmas and a prosperous New Year.</p>
+</div></section>
+<script>(function(){{if(new Date()>=new Date(2027,0,4)){{var x=document.getElementById('xmasHours');if(x)x.remove();}}}})();</script>'''
 KERRY_TEL = "tel:+3536841974"
 KERRY_PHONE = "068 41974"
 
@@ -634,11 +649,11 @@ HEAD_TPL = '''<meta charset="utf-8">
 
 def full_doc(name, title, body):
     return ('<!doctype html>\n<html lang="en-IE">\n<head>\n' + HEAD_TPL.format(title=title) +
-            '\n</head>\n<body>\n' + header(name) + '\n<main>' + body + '</main>\n' + footer() + '\n</body>\n</html>\n')
+            '\n</head>\n<body>\n' + header(name) + '\n<main>' + xmas_notice() + body + '</main>\n' + footer() + '\n</body>\n</html>\n')
 
 def fragment(name, title, body):
     return (HEAD_TPL.format(title=title).replace("<title>" + title, "<title>O'Sullivan Agri Website")
-            + "\n" + header(name) + '\n<main>' + body + '</main>\n' + footer() + "\n")
+            + "\n" + header(name) + '\n<main>' + xmas_notice() + body + '</main>\n' + footer() + "\n")
 
 for d in ("site", ".preview"):
     target = OUT / d
